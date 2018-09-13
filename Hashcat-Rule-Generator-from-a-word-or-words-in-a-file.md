@@ -31,4 +31,8 @@ The script output of cat is over 360 different versions of pre and append. Here 
 `$<$/$-$\$T`
 `^T^\^-^/^<`
 
-There are still some issues with the script; however, it does a great job creating the permutations that I forgot to add manually.
+Usage:
+python.exe c:\data\python\rule_generator.py -w cat -o c:\data\your_rule.rule
+python.exe c:\data\python\rule_generator.py -f c:\data\badwords.txt -o c:\data\your_rule.rule
+
+There are still some issues with the script; however, it does a great job creating the permutations that I forget to add manually.
