@@ -1,4 +1,4 @@
-This python script was based on the work done by madglory (https://github.com/madglory/permute_wordlist/blob/master/permuteWordlist.py)
+This python script (https://github.com/awillard1/Pen-Test-Tools/blob/master/hashcat/rule_generator.py) was based on the work done by madglory (https://github.com/madglory/permute_wordlist/blob/master/permuteWordlist.py)
 
 During the course of password cracking, several rules had been created, but I kept getting confused which permutations I needed in my rule of specific acronyms and words that would show up in passwords.
 
