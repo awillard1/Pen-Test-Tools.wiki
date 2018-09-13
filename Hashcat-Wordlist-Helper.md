@@ -4,8 +4,9 @@ Working with Jake Miller (https://laconicwolf.com/), we tackled this simple scri
 
 The script initially would save a file with unique passwords, then save a file with passwords stripped of numbers and special characters to create a word list file. This was previously done using:
 
-sed 's/[^a-zA-Z]//g' lists/XXX > lists/XXX.tmp
-awk '!seen[$0]++' lists/XXX.tmp > lists/XXX.lst
+`sed 's/[^a-zA-Z]//g' lists/XXX > lists/XXX.tmp`
+
+`awk '!seen[]++' lists/XXX.tmp > lists/XXX.lst`
 
 After further analysis, it was decided that the script should unique the word list using lower case. Since rules for Hashcat and JtR can manipulate the casing of the characters in the word list, this would reduce duplicate processing of data.
 
