@@ -50,6 +50,7 @@ For example I use a rule list that has append only for special characters and nu
 So `-r rules/num_p.rule -r rules/d3ad0ne.rule` is different than `-r rules/d3ad0ne.rule -r rules/num_p.rule`
 
 If I wanted to prepend CATS1 to a word but used two rules you need to reverse it. If I generated a rule for cats and all variants in 1 file and have specials and numbers in another rule file I have to reverse the order.
+
 `CATS` would come from the cats generated rule file as `^S^T^A^C`
 
 `1` would come from my num_p.rule file as `^1`
