@@ -43,7 +43,7 @@ While certain rules already handle leet speak, they process on the words in the 
 
 These scripts allow you to create quick rules to append to hashcat with wordlists and also along side of other rules.
 
-For example I use a rule list that has append only for special characters and numbers and one that is a prepend. I like to run these rules in many different ways. Ordering of the rules does matter with hashcat especially if you are prepending.
+For example: I use a rule list that has append only for special characters and numbers and one that is a prepend. I like to run these rules in many different ways. Ordering of the rules does matter with hashcat especially if you are prepending.
 
 >**The referenced files for num_p.rule and num_a.rule can be found at https://github.com/awillard1/Pen-Test-Tools/tree/master/hashcat/rules**
 
