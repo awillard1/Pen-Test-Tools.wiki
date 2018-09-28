@@ -1,4 +1,4 @@
-When exporting passwords from Hashcat, you will encounter $HEX[] in the output. While this output works well with Hashcat, it may not be in the format you need. It was also seen that you may decode a $HEX[] value just to find out there is a $HEX[] value embedded that may need to be decoded from the original decode.
+When exporting passwords from Hashcat, you will encounter `$HEX[]` in the output. While this output works well with Hashcat, it may not be in the format you need. It was also seen that you may decode a `$HEX[]` value just to find out there is a `$HEX[]` value embedded that may need to be decoded from the original decode.
 
 Working with Jake Miller (https://laconicwolf.com/), we tackled this simple script quickly.
 
