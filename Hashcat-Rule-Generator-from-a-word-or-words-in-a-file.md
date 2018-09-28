@@ -7,6 +7,7 @@ These python scripts (https://github.com/awillard1/Pen-Test-Tools/blob/master/ha
 The idea was to create as many variants of a word to ensure they were added to the words in the wordlist.
 
 So for example append of cat would be $c$a$t
+
 However the pre would be ^t^a^c
 
 The script output of cat is over 360 different versions of pre and append. Here are the first 22 items it created:
