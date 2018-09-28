@@ -43,7 +43,7 @@ While certain rules already handle leet speak, they process on the words in the 
 
 These scripts allow you to create quick rules to append to hashcat with wordlists and also along side of other rules.
 
-For example: I use a rule list that has append only for special characters and numbers and one that is a prepend. I like to run these rules in many different ways. Ordering of the rules does matter with hashcat especially if you are prepending.
+For example: I use a rule list that has append only for special characters/numbers and one that is a prepend. I like to run these rules in many different ways. Ordering of the rules does matter with hashcat especially if you are prepending.
 
 >**The referenced files for num_p.rule and num_a.rule can be found at https://github.com/awillard1/Pen-Test-Tools/tree/master/hashcat/rules**
 
@@ -58,6 +58,8 @@ If I wanted to prepend CATS1 to a word but used two rules you need to reverse it
 To have the CATS1 added prior to the word in the dictionary you'd do: `-r rules/num_p.rule -r rules/cats.rule`
  
 A simple example is with the append.
-`-r rules/d3ad0ne.rule -r rules/num_a.rule` would run the d3ad0ne rule the append a special or number to the end of the mutated word
+`-r rules/d3ad0ne.rule -r rules/num_a.rule` would run the d3ad0ne rule then append a special or number to the end of the mutated word
 
 `-r rules/num_a.rule -r rules/d3ad0ne.rule` would append the characters to the end then mutate the word.
+
+Manipulating the wordlist based on patterns seen in cracked passwords can be very useful. Using the rule generator in combination with wordlist helper (https://github.com/awillard1/Pen-Test-Tools/wiki/Hashcat-Wordlist-Helper), you may be able to increase your success.
