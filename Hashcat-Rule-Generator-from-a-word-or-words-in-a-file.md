@@ -41,9 +41,9 @@ While certain rules already handle leet speak, they process on the words in the 
 
 `python.exe c:\data\python\rule_generator.py -f c:\data\badwords.txt -o c:\data\your_rule.rule`
 
-These scripts allow you to quickly create rules to append to hashcat with wordlists and also along side of other rules.
+These scripts allow you to quickly create rules to append to hashcat with wordlists and in combination with other rules.
 
-For example: I use a rule list that has append only for special characters/numbers and one that is a prepend. I like to run these rules in many different ways. Ordering of the rules does matter with hashcat especially if you are prepending.
+For example: I use a rule list that has append only for special characters/numbers and one that is a prepend of the same. I like to run these rules in many different ways. Ordering of the rules does matter with hashcat especially if you are prepending.
 
 >**The referenced files for num_p.rule and num_a.rule can be found at https://github.com/awillard1/Pen-Test-Tools/tree/master/hashcat/rules**
 
