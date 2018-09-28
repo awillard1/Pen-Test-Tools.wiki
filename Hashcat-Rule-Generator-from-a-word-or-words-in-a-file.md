@@ -11,28 +11,28 @@ So for example append of cat would be $c$a$t
 However the pre would be ^t^a^c
 
 The script output of cat is over 360 different versions of pre and append. Here are the first 22 items it created:
-`$($/$-$\$+`
-`^+^\^-^/^(`
+`$S$/$-$\$'$]$[$'`
+`^'^[^]^'^\^-^/^S`
+`$c$/$-$\`
+`^7^\^-^/^c`
 `$K$@$'$]$[$'`
 `^'^[^]^'^@^K`
-`$c$a$T`
-`^T^a^c`
-`$K`
-`^7^4^K`
-`$S$/$\`
-`^7^\^/^S`
-`$C$a$'$]$[$'`
-`^'^[^]^'^a^C`
-`$S$@$'$]$[$'`
-`^'^[^]^'^@^S`
-`$<$/$-$\`
-`^7^\^-^/^<`
-`$K$A$+`
-`^+^A^K`
-`$S$a$'$]$[$'`
-`^'^[^]^'^a^S`
-`$<$/$-$\$T`
-`^T^\^-^/^<`
+`$<$A$+`
+`^+^A^<`
+`$c$@$T`
+`^T^@^c`
+`$c$@$7`
+`^7^@^c`
+`$($a$+`
+`^+^a^(`
+`$($/$-$\$'$]$[$'`
+`^'^[^]^'^\^-^/^(`
+`$($/$\$+`
+`^+^\^/^(`
+`$C$A$t`
+`^t^A^C`
+`$c$/$\$t`
+`^t^\^/^c`
 
 While certain rules already handle leet speak, they process on the words in the wordlist. By breaking out words into their own rule, and then joining them with other haschat rules, we can control how the manipulation of our rules are appended/prepended to our wordlist to increase success.
 
