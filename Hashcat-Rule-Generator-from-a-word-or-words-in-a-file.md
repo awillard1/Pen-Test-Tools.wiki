@@ -1,4 +1,4 @@
-During the course of password cracking, several rules had been created, but I kept getting confused which permutations I needed in my rule files for specific acronyms and words that would show up in passwords.
+During the course of password cracking, several rules had been created based on client acronyms, but I kept getting confused which permutations I needed in my rule files.
 
 After discussing the issues with Jake Miller (https://laconicwolf.com/), a version of the script started to take shape. The rule generator needed to create the pre and append rules based on the characters passed to the script.
 
