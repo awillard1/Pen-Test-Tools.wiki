@@ -1,0 +1,36 @@
+Recently I have been involved in testing different upload features in applications. Here are somethings I have learned.
+
+Firefox is your friend. Before I go into detail on this, I think that Firefox implemented the response headers correctly. I disagree with a browser that makes assumptions about the characters in a filename. If a developer can not encode a filename correctly for the Content-Disposition header, that is on the developer. For example, if a developer 100% intended, for whatever reason, that a " or a [SPACE] be used in the header, the browser should not change that functionality.
+
+## Content-Disposition Header
+
+So for that reason, I love Firefox to test file upload character encoding issues. Here are a few I have run across:
+
+1. filename is not wrapped in quotes
+2. filename is wrapped in quotes
+3. filename is wrapped in apostrophe
+
+If not in quotes, spaces in a filename could be your friend to load a malicious filetype
+If wrapped in quotes, put a " in the filename when uploading and see if you can get the response header to have "filename.EVILEXT".pdf 
+if wrapped in apostrophe, pat a ' in the filename when uploading and see if you can get the response header to have 'filename.EVILEXT'.pdf
+
+The above assumes that the Content-Disposition header is attachment or inline.
+
+## File physically uploaded to server
+
+What if you can get it to display on the server?
+
+That is magic. Try uploading your file, when you intercept the request, use characters such as #,%23,?,%3F,;,%3B
+
+I have tested several applications that fail to check for characters such as the above. 
+
+The # or %23 indicate a bookmark/anchor in a page
+The ? or %3F would allow you to indicate that you have a querystring
+The ; or %3B would allow you to potentially separate your URL, as seen with certain applications that have JSESSIONID show up in the URL.
+
+There are many other things to attempt to break. Sometimes using the encoded values in the filename will get converted to the appropriate character on the response.
+
+Don't stop trying to break this just because the basic things failed. Sometimes null bytes work or %0D,%0A etc may allow you to bypass something.
+
+The mime type may need to be modified if they are trying to test that.
+Sometimes they actually test the file type but they don't check for EOF. This is great for us because you can have all the junk you want in a file for jsp, asp, hta, htm, and other types. Recommend opening a web browser, create a tab and navigate to about:blank, then print that file to PDF. Open your favorite text editor, go to the last line in the file and insert your malicious payload. If you are able to create a file that bypasses the filename restrictions, and magic number check, you could potentially get you evil payload to impact other users.
