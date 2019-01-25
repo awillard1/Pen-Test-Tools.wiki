@@ -18,9 +18,7 @@ The above assumes that the Content-Disposition header is attachment or inline.
 
 ## File physically uploaded to server
 
-What if you can get it to display on the server?
-
-That is magic. Try uploading your file, when you intercept the request, use characters such as #,%23,?,%3F,;,%3B
+What if you can get it to display on the server? Try uploading your file, when you intercept the request, use characters such as #,%23,?,%3F,;,%3B
 
 I have tested several applications that fail to check for characters such as the above. 
 
