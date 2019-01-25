@@ -63,6 +63,12 @@ Content-Type: text/html
 
 ```bash
 -----------------------------13131533331276
+Content-Disposition: form-data; name=uploadFile; filename="evil.hta%27.pdf"
+Content-Type: text/html
+```
+
+```bash
+-----------------------------13131533331276
 Content-Disposition: form-data; name=uploadFile; filename=evil.hta%27.pdf
 Content-Type: text/html
 ```
