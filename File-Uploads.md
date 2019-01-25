@@ -82,3 +82,4 @@ Content-Disposition: attachment; filename="evil.hta".pdf"
 Content-Disposition: attachment; filename=evil.hta .pdf
 Content-Disposition: attachment; filename='evil.hta'.pdf'
 ```
+The file I use for my hta file is a simple MsgBox of the user environment variable. [Not Evil HTA file](https://github.com/awillard1/Pen-Test-Tools/blob/master/TestFiles/demo.hta)
