@@ -1,6 +1,6 @@
 Checking for SQLi can sometimes be very simple. The way I begin tackling SQL injection (not Blind SQLi) is to try just a few techniques. If is how your understand the response that will help determine if there may be an injection.
 
-I start out normally just with a XSS style text input. I like to use ```'">asdf``` or something similar. If I can see that an error occurred or for the sake of XSS the characters didn't encode, I am on the path to finding something.
+I start out normally just with a XSS style text input. I like to use ```'">asdf``` or something similar. If I can see that an error occurred or if the characters didn't encode in the response, I am on the path to finding something.
 
 If I am dealing with numbers I use the minus sign. This may require knowing two integers you have access to. If I have access to integer 4 and 1 but not 2 and 3, I can try things like 5-1 to see if it pulls record 4. I could try 4-3 to see if I can access item 1. I use the minus because certain applications will let you use + as a space. So if you didn't explicitly say %2b you may miss your injection.
 
