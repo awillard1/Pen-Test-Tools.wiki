@@ -73,7 +73,7 @@ Content-Disposition: form-data; name=uploadFile; filename=evil.hta%27.pdf
 Content-Type: text/html
 ```
 
-## What To look for on the response (in your debugging proxy)
+## What to look for on the response (in your debugging proxy)
 You need to be looking out for the Content-Disposition Response Header
 Here are a few that would indicate a Firefox user would be able to possibly run your file.
 
