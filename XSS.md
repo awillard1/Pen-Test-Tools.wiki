@@ -85,8 +85,8 @@ This would lead to
 If you copy the two alerts and paste into the Console of the web browser, execute and get two alerts and value of NaN
 ```javascript
 alert(1)+alert(2)
-NaN
 ```
+Other fun breakouts
 ```html
 a'*prompt(123)*'
 <script>
