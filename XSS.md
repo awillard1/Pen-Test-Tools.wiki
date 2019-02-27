@@ -138,6 +138,7 @@ A lot of times you will notice that " or ' has become %22 or %27 in Chrome, Fire
 %2b -- + (this is important for sql injection)
 %26%2360; -- <
 %26%2362; -- >
+%u003C -- <
 \u003C -- <
 \x27 -- '
 %26lt; or %26lt -- <
