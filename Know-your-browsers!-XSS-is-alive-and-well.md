@@ -12,7 +12,7 @@ Our payload sent via a simple query string of "'
 
 That is right, Edge let us pass '
 
-This is very important, because most web applications today are Ajax based. This means people write/generated a lot of JavaScript which inject user input into the scripts. 
+This is very important, because most web applications today are Ajax based. 
 
 ```javascript
 if ('asdf'==ProcessTheGetParameterHere){}
