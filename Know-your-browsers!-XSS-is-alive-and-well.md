@@ -35,6 +35,6 @@ if ('asdf'=='asdf'){prompt(123);}//'){}
 
 In the application tested, Edge did not care that we broke the JavaScript. It didn't care we added a simple function. The basic JavaScript executed.
 
-Do not forget to attempt to break out of functions and don't just test in 1 browser. If you aren't familiar with some of the debugging proxies.
+Do not forget to attempt to break out of functions and don't just test in 1 browser.
 
 This is not encompassing of how all the browsers work with characters. That should be a learning opportunity to discover other bypasses. It is important to also understand how browsers and web applications handle all sorts of characters and encodings.
