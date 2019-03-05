@@ -2,6 +2,30 @@ Recently I have been involved in testing different upload features in applicatio
 
 Firefox is your friend. Before I go into detail on this, I think that Firefox implemented the response headers correctly. I disagree with a browser that makes assumptions about the characters in a filename. If a developer can not encode a filename correctly for the Content-Disposition header, that is on the developer. For example, if a developer 100% intended, for whatever reason, that a " or a [SPACE] be used in the header, the browser should not change that functionality.
 
+## Not all periods are exactly the same
+
+While a . and %2e are . that doesn't make them the same programmatically. 
+
+If code is looking for
+```csharp
+indexOf('.')
+```
+That will not find %2e if that is what is sent to that line of code. While intercepting your upload, modify the content-disposition filename to see how the application handles the data:
+```
+-----------------------------13131533331276
+Content-Disposition: form-data; name=uploadFile; filename="evil.pdf%2ehta"
+```
+The logic you hope will fail is:
+1. they are looking for indexOf() or the lastIndexOf()
+2. they look for 3 or 4 characters after that to determine the type but still allow the rest of the string to go along for the ride into the database.
+
+When you call the file out, you are hoping that they have UrlDecoded %2e on the call of the file or if you are lucky, they stored %2e as . in the database.
+
+In your response, you hope for:
+```
+Content-Disposition: attachment; filename="evil.pdf.hta"
+```
+
 ## Wait when uploading to systems that use JavaScript checks
 
 So when the file is chosen, certain applications run checks against that file prior to uploading. Use this to your advantage. Choose a fake valid type, wait for the checks to run, then when you upload, intercept the request and then make modifications to your filename, content type and body of the file (as needed).
