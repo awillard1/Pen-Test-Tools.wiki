@@ -9,6 +9,7 @@ Our payload sent via a simple query string of "'
 3. **Edge: %22'**
 4. Opera: %22%27
 5. Internet Explorer: "'
+6. Safari iPhone10x: %22%27
 
 That is right, Edge let us pass '
 
