@@ -10,7 +10,7 @@ Our payload sent via a simple query string of "'
 4. Opera: %22%27
 5. Internet Explorer: "'
 6. Safari iPhone10x: %22%27
-7. Android Chrome (Samgsung): %22%27
+7. Android Chrome (Samsung): %22%27
 
 That is right, Edge let us pass '
 
