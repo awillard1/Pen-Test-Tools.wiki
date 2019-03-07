@@ -24,7 +24,9 @@ Open your favorite browser and see what happens when you access this url (as lon
 
 https://www.aswsec.com/pub-release/filetype/poc.php
 
-Video of the issue in Microsoft Edge 42.17134.1.0 https://github.com/awillard1/Pen-Test-Tools/blob/master/TestFiles/msedge.mp4
+Video of the issue in Microsoft Edge 42.17134.1.0 
+
+https://github.com/awillard1/Pen-Test-Tools/blob/master/TestFiles/msedge.mp4
 
 Proof of concept code
 ```php
