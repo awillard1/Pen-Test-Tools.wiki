@@ -1,5 +1,7 @@
 One of my favorite things was how Internet Explorer handled ' and " via GET requests. Then came the pain of their XSS filtering. But as we say goodbye to Internet Explorer, we say hello to Edge.
 
+At the end of the article is a URL to copy and paste into each browser.
+
 As of 3/4/2019 this is how browsers send the "' data via a GET request in a URL query string on Windows.
 
 Our payload sent via a simple query string of "'
@@ -44,4 +46,6 @@ This is not encompassing of how all the browsers work with characters. That shou
 ## Try It
 Using various browsers see what happens. Then try Microsoft Edge.
 
+```
 https://www.aswsec.com/pub-release/js/poc.php?s='){alert(123);//
+```
