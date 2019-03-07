@@ -47,5 +47,5 @@ This is not encompassing of how all the browsers work with characters. That shou
 Using various browsers see what happens. Then try Microsoft Edge.
 
 ```
-https://www.aswsec.com/pub-release/js/poc.php?s='){alert(123);//
+https://www.aswsec.com/pub-release/js/poc.php?s='){alert(123)};//
 ```
