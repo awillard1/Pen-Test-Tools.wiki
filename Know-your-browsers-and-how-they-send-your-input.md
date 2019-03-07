@@ -1,6 +1,7 @@
 One of my favorite things was how Internet Explorer handled ' and " via GET requests. Then came the pain of their XSS filtering. But as we say goodbye to Internet Explorer, we say hello to Edge.
 
 At the end of the article is a URL to copy and paste into each browser.
+
 **_Video of the test:_**
 
 https://github.com/awillard1/Pen-Test-Tools/blob/master/TestFiles/browsers-xss-by-apos.mp4
