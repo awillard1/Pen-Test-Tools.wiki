@@ -38,6 +38,8 @@ fclose($fp)
 
 ```
 
+The file that it reads: https://www.aswsec.com/pub-release/filetype/test.txt
+
 ## Not all periods are exactly the same
 
 While a . and %2e are . that doesn't make them the same programmatically. 
