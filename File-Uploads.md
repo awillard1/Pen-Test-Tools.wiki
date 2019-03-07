@@ -166,17 +166,17 @@ See use the URLs below so see what happens in different browsers. I have removed
 The code for the pages below is at:
 
 https://github.com/awillard1/Pen-Test-Tools/tree/master/escapes/php-poc
-
+### Content-Disposition where file name is not wrapped with " or '
 https://www.aswsec.com/pub-release/filetype/poc-none.php?s=%20
 
 https://www.aswsec.com/pub-release/filetype/poc-none.php?s=;
 
 https://www.aswsec.com/pub-release/filetype/poc-none.php?s=%22
-
+### Content-Disposition wrapped in '
 https://www.aswsec.com/pub-release/filetype/poc-apos.php?s=%27
 
 https://www.aswsec.com/pub-release/filetype/poc-apos.php?s=%22
-
+### Content-Disposition wrapped in "
 https://www.aswsec.com/pub-release/filetype/poc-quote.php?s=%22
 
 https://www.aswsec.com/pub-release/filetype/poc-quote.php?s=%27
