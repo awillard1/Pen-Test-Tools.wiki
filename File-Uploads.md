@@ -2,6 +2,8 @@ Recently I have been involved in testing different upload features in applicatio
 
 Firefox is your friend. Before I go into detail on this, I think that Firefox implemented the response headers correctly. I disagree with a browser that makes assumptions about the characters in a filename. If a developer can not encode a filename correctly for the Content-Disposition header, that is on the developer. For example, if a developer 100% intended, for whatever reason, that a " or a [SPACE] be used in the header, the browser should not change that functionality.
 
+At the very end of this article, check out the links and try them in different browsers.
+
 ## Microsoft EDGE File Extension Truncation
 Valid in version Microsoft Edge 42.17134.1.0
 
@@ -156,3 +158,23 @@ Content-Disposition: attachment; filename=evil.hta .pdf
 Content-Disposition: attachment; filename='evil.hta'.pdf'
 ```
 The file I use for my hta file is a simple MsgBox of the user environment variable. [Not Evil HTA file](https://github.com/awillard1/Pen-Test-Tools/blob/master/TestFiles/demo.hta)
+
+## Try It
+
+See use the URLs below so see what happens in different browsers. I have removed the Content-Type header, as this is an issue in a lot of software.
+
+The code for the pages below is at https://github.com/awillard1/Pen-Test-Tools/tree/master/escapes/php-poc
+
+https://www.aswsec.com/pub-release/filetype/poc-none.php?s=%20
+
+https://www.aswsec.com/pub-release/filetype/poc-none.php?s=;
+
+https://www.aswsec.com/pub-release/filetype/poc-none.php?s=%22
+
+https://www.aswsec.com/pub-release/filetype/poc-apos.php?s=%27
+
+https://www.aswsec.com/pub-release/filetype/poc-apos.php?s=%22
+
+https://www.aswsec.com/pub-release/filetype/poc-quote.php?s=%22
+
+https://www.aswsec.com/pub-release/filetype/poc-quote.php?s=%27
