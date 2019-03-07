@@ -4,6 +4,7 @@ Firefox is your friend. Before I go into detail on this, I think that Firefox im
 
 ## Microsoft EDGE File Extension Truncation
 Valid in version Microsoft Edge 42.17134.1.0
+
 This was not the behavoir in 40.15063.674.0
 
 Apparently, as you will read further in this article about some tricks for work around with FireFox and all, this one completely blew my mind. Normally with a filename is wrapped in "filename.ext", you expect the filename to be filename.ext
