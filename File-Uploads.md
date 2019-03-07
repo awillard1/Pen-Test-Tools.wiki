@@ -3,6 +3,9 @@ Recently I have been involved in testing different upload features in applicatio
 Firefox is your friend. Before I go into detail on this, I think that Firefox implemented the response headers correctly. I disagree with a browser that makes assumptions about the characters in a filename. If a developer can not encode a filename correctly for the Content-Disposition header, that is on the developer. For example, if a developer 100% intended, for whatever reason, that a " or a [SPACE] be used in the header, the browser should not change that functionality.
 
 ## Microsoft EDGE File Extension Truncation
+Valid in version Microsoft Edge 42.17134.1.0
+This was not the behavoir in 40.15063.674.0
+
 Apparently, as you will read further in this article about some tricks for work around with FireFox and all, this one completely blew my mind. Normally with a filename is wrapped in "filename.ext", you expect the filename to be filename.ext
 
 Well that is just not the case with MS EDGE as of 3/9/2019. You can insert a ; in your file name such as "filename.hta;.jpg"
@@ -15,10 +18,12 @@ Content-Disposition: attachment; filename="evil.hta;.jpg"
 
 Our actual file is saved to our system as evil.hta
 
-Give it a try:
-Open your favorite browser and see what happens when you access this url:
+### Give it a try:
+Open your favorite browser and see what happens when you access this url (as long as you didn't use edge, it should be a txt file. If you used Edge, hopefully you got an html file - check your version):
 
 https://www.aswsec.com/pub-release/filetype/poc.php
+
+Video of the issue in Microsoft Edge 42.17134.1.0 https://github.com/awillard1/Pen-Test-Tools/blob/master/TestFiles/msedge.mp4
 
 Proof of concept code
 ```php
