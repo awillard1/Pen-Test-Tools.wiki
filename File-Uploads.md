@@ -43,6 +43,12 @@ fclose($fp)
 
 The file that it reads: https://www.aswsec.com/pub-release/filetype/test.txt
 
+If the developer would have encoded the filename, this wouldn't have been an issue. The file would download properly as a txt. So, is this issue with the browser or is it with the developer.
+
+```php
+header('Content-Disposition: attachment; filename="test.html%3b.txt"');
+```
+
 ## Not all periods are exactly the same
 
 While a . and %2e are . that doesn't make them the same programmatically. 
