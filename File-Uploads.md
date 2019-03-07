@@ -7,7 +7,7 @@ _**At the very end of this article, check out the links and try them in differen
 ## Microsoft EDGE File Extension Truncation
 Valid in version Microsoft Edge 42.17134.1.0
 
-This was not the behavoir in 40.15063.674.0
+This was not the behavoir in Microsoft Edge 40.15063.674.0
 
 UPDATE - Well played Microsoft, you are fixed in Microsoft Edge 44.17763.1.0
 
