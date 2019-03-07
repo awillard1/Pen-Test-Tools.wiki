@@ -3,7 +3,7 @@ Recently I have been involved in testing different upload features in applicatio
 Firefox is your friend. Before I go into detail on this, I think that Firefox implemented the response headers correctly. I disagree with a browser that makes assumptions about the characters in a filename. If a developer can not encode a filename correctly for the Content-Disposition header, that is on the developer. For example, if a developer 100% intended, for whatever reason, that a " or a [SPACE] be used in the header, the browser should not change that functionality.
 
 ## Microsoft EDGE File Extension Truncation
-Apparently as you will read further in this article about some tricks for work around with FireFox and all, this one completely blew my mind. Normally with a filename is wrapped in "filename.ext", you expect the filename to be filename.ext
+Apparently, as you will read further in this article about some tricks for work around with FireFox and all, this one completely blew my mind. Normally with a filename is wrapped in "filename.ext", you expect the filename to be filename.ext
 
 Well that is just not the case with MS EDGE as of 3/9/2019. You can insert a ; in your file name such as "filename.hta;.jpg"
 
