@@ -30,3 +30,4 @@ cd
 d
 ```
 
+I also recommend [Jake Miller's](https://laconicwolf.com/) very useful [pot file script](https://github.com/laconicwolf/Password-Scripts/blob/master/pot.py) utilizing the -c option to create a stripped wordlist from your pot files (hashcat or jtr).
