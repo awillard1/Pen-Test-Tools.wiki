@@ -7,7 +7,7 @@ If your environment requires users to have rather large passwords, I highly sugg
 d
 cd
 ```
-Utilizing rules such as dive, d3ad0ne and then chaining the dup.rule file for 1 or both of the above could really help.
+Utilizing rules such as dive, t0xlc, generated, d3ad0ne and then chaining the dup.rule file for 1 or both of the above could really help.
 
 In this scenario the rule exists in rules/dup.rule
 ```
