@@ -23,7 +23,10 @@ I also like to tack on specials at the end sometimes. Using a variation of [the 
 ```
 hashcat64.exe -m 100 -o mine.txt -r rules/generated.rule -r rules/dup.rule -r rules/num_p.txt ../hashes/hashes.txt ../wordlists/english.txt
 ```
-
-I have just scratched the surface of this; however, I hope that this will help someone who may be looking to do the same thing. Unfortunately, I don't have a lot of time to dedicate to learning how to write rules.
-
+If you really love JtR instead of hashcat, you can modify your john.conf and add something like:
+```
+[List.Rules:Duplicate]
+cd
+d
+```
 
