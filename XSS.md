@@ -91,7 +91,14 @@ alert(1)+alert(2)
 if one of the following does not get encoded; you possibly can use them to execute XSS.
 
 ```
-/ * + - 
++ 	Addition
+- 	Subtraction
+* 	Multiplication
+** 	Exponentiation
+/ 	Division
+% 	Modulus (Remainder)
+++ 	Increment
+-- 	Decrement
 ```
 If + ; [space] all get encoded to %2b %3b and %20 (also + may also may render as %20 so you'd have to force %2b); however, / ' ( ) are not encoded there is still a chance for XSS.
 
