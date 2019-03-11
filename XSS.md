@@ -66,7 +66,7 @@ Don't forget %0D%0A if you need a new line and it renders as a new line
 
 ## Use Math/Arithmetic to Execute XSS
 
-if one of the following does not get encoded; you possibly can use them to execute XSS.
+If one of the following does not get encoded; you possibly can use them to execute XSS.
 
 ```
 + 	Addition
