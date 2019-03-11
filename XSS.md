@@ -105,7 +105,9 @@ If + ; [space] all get encoded to %2b %3b and %20 (also + may also may render as
 
 The odd failure identified was I could break out of window.open with ') but all the usual ; + use cases ended up encoded.
 
-If you use math functions such as division, addition, subtractions or multiplication (in the next example), you can ')/alert(123)// and that will execute the XSS.
+If you use Arithmetic, you can ')/alert(123)// and that will execute the XSS. Notice the .com')/alert(123)//
+
+The first / is division and the // comments out the rest of the data in onClick.
 
 ```html
 <a href="javascript:{}" onClick="window.open('https://www.aswsec.com')/alert(123)//&amp;OLDURL', 'stuff', 
