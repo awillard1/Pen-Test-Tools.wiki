@@ -64,7 +64,7 @@ Sometimes you can't reconstruct but you can make the Javascript right
 ```
 Don't forget %0D%0A if you need a new line and it renders as a new line
 
-## Obscure Breakout
+## Use Math/Arithmetic to Execute XSS
 EXTREMELY Useful if you can't use ; or // to escape your function calls. You may have to
 reconstruct your functions using ') or matching the total number of parameters and you may have to
 clean up the end by calling the function again and passing useless data, but your javascript has to be correct.
@@ -85,8 +85,7 @@ This would lead to
 If you copy the two alerts and paste into the Console of the web browser, execute and get two alerts and value of NaN
 ```javascript
 alert(1)+alert(2)
-```
-### Use Math/Arithmetic 
+``` 
 
 if one of the following does not get encoded; you possibly can use them to execute XSS.
 
