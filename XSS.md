@@ -65,6 +65,20 @@ Sometimes you can't reconstruct but you can make the Javascript right
 Don't forget %0D%0A if you need a new line and it renders as a new line
 
 ## Use Math/Arithmetic to Execute XSS
+
+if one of the following does not get encoded; you possibly can use them to execute XSS.
+
+```
++ 	Addition
+- 	Subtraction
+* 	Multiplication
+** 	Exponentiation
+/ 	Division
+% 	Modulus (Remainder)
+++ 	Increment
+-- 	Decrement
+```
+
 EXTREMELY Useful if you can't use ; or // to escape your function calls. You may have to
 reconstruct your functions using ') or matching the total number of parameters and you may have to
 clean up the end by calling the function again and passing useless data, but your javascript has to be correct.
@@ -87,18 +101,6 @@ If you copy the two alerts and paste into the Console of the web browser, execut
 alert(1)+alert(2)
 ``` 
 
-if one of the following does not get encoded; you possibly can use them to execute XSS.
-
-```
-+ 	Addition
-- 	Subtraction
-* 	Multiplication
-** 	Exponentiation
-/ 	Division
-% 	Modulus (Remainder)
-++ 	Increment
--- 	Decrement
-```
 If + ; [space] all get encoded to %2b %3b and %20 (also + may also may render as %20 so you'd have to force %2b); however, / ' ( ) are not encoded there is still a chance for XSS.
 
 The odd failure identified was I could break out of window.open with ') but all the usual ; + use cases ended up encoded.
