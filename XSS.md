@@ -86,7 +86,7 @@ If you copy the two alerts and paste into the Console of the web browser, execut
 ```javascript
 alert(1)+alert(2)
 ```
-### Use Math Functions
+### Use Math/Arithmetic 
 
 if one of the following does not get encoded; you possibly can use them to execute XSS.
 
