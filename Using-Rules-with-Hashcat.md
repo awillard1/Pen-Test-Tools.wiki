@@ -102,7 +102,7 @@ $=
 ^+
 ^=
 ```
-**Append Number and Special**
+**Append Number or Special**
 ```
 $1
 $2
