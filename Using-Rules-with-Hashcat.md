@@ -19,7 +19,16 @@ asdf123 becomes
 * asdf123asdf123
 * Asdf123Asdf123
 
+
 I also like to tack on specials at the end sometimes. Using a variation of [the num append rules](https://github.com/awillard1/Pen-Test-Tools/blob/master/hashcat/rules/num_a.rule) could be beneficial.
+
+Another useful rule to duplicate the words is:
+```
+p1c
+p2c
+p2c
+```
+
 ```
 hashcat64.exe -m 100 -o mine.txt -r rules/generated.rule -r rules/dup.rule -r rules/num_p.txt ../hashes/hashes.txt ../wordlists/english.txt
 ```
