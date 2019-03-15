@@ -41,8 +41,8 @@ d
 
 I also recommend [Jake Miller's](https://laconicwolf.com/) very useful [pot file script](https://github.com/laconicwolf/Password-Scripts/blob/master/pot.py). Utilizing the -c option will create a stripped wordlist from your pot files (hashcat or jtr).
 
-# Appendix
-Append Number
+# Appendix A - What is in my rule files
+**Append Number**
 ```
 $1
 $2
@@ -55,7 +55,7 @@ $8
 $9
 $0
 ```
-Prepend Number
+**Prepend Number**
 ```
 ^1
 ^2
@@ -68,8 +68,7 @@ Prepend Number
 ^9
 ^0
 ```
-
-Append Special
+**Append Special**
 ```
 $!
 $@
@@ -86,8 +85,7 @@ $-
 $+
 $=
 ```
-
-Prepend Special
+**Prepend Special**
 ```
 ^!
 ^@
@@ -104,5 +102,40 @@ Prepend Special
 ^+
 ^=
 ```
-
-
+**Append Number and Special**
+```
+$1
+$2
+$3
+$4
+$5
+$6
+$7
+$8
+$9
+$0
+$!
+$@
+$#
+$$
+$%
+$^
+$&
+$*
+$(
+$)
+$_
+$-
+$+
+$=
+```
+**Duplicate**
+```
+p1c
+p2c
+p3c
+```
+**Capitalize the first letter and lower the rest**
+```
+c
+```
