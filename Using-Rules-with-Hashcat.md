@@ -40,3 +40,69 @@ d
 ```
 
 I also recommend [Jake Miller's](https://laconicwolf.com/) very useful [pot file script](https://github.com/laconicwolf/Password-Scripts/blob/master/pot.py). Utilizing the -c option will create a stripped wordlist from your pot files (hashcat or jtr).
+
+# Appendix
+Append Number
+```
+$1
+$2
+$3
+$4
+$5
+$6
+$7
+$8
+$9
+$0
+```
+Prepend Number
+```
+^1
+^2
+^3
+^4
+^5
+^6
+^7
+^8
+^9
+^0
+```
+
+Append Special
+```
+$!
+$@
+$#
+$$
+$%
+$^
+$&
+$*
+$(
+$)
+$_
+$-
+$+
+$=
+```
+
+Prepend Special
+```
+^!
+^@
+^#
+^^
+^%
+^^
+^&
+^*
+^(
+^)
+^_
+^-
+^+
+^=
+```
+
+
