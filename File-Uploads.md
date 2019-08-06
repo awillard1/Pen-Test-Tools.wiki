@@ -11,6 +11,8 @@ This was not the behavoir in Microsoft Edge 40.15063.674.0
 
 UPDATE - Well played Microsoft, you are fixed in Microsoft Edge 44.17763.1.0
 
+UPDATE - Well not played...there is a bypass in 44.17763.1.0
+
 Apparently, as you will read further in this article about some tricks for work around with FireFox and all, this one completely blew my mind. Normally with a filename is wrapped in "filename.ext", you expect the filename to be filename.ext
 
 Well that is just not the case with MS EDGE as of 3/9/2019. You can insert a ; in your file name such as "filename.hta;.jpg"
