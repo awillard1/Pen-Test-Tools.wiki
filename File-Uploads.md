@@ -1,4 +1,4 @@
-When testing file upload functionality, not only is it important to modify the post parameters, but you should understand how your file is returned to you via the application. Understanding the Response headers and how browsers handles the filename in the Content-Disposition header if the file is returned as an attachment. 
+When testing file upload functionality, not only is it important to modify the post parameters, but you should understand how your file is returned to you via the application. Understanding the response headers and how browsers handles the filename in the Content-Disposition header if the file is returned as an attachment. 
 
 _**Check out the links and try them in different browsers.**_
 
