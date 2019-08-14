@@ -24,8 +24,6 @@ You would expect the filename to be filename.hta;.jpg (at least that is how is w
 Content-Disposition: attachment; filename="evil.hta;.jpg"
 ```
 
-Our actual file is saved to our system as evil.hta
-
 #### Give it a try:
 Open your favorite browser and see what happens when you access this url (as long as you didn't use edge, it should be a txt file. If you used Microsoft Edge, hopefully you got an html file prior to version 44.17763.1.0):
 
