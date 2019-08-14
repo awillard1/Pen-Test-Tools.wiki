@@ -59,7 +59,7 @@ header('Content-Disposition: attachment; filename="test.html%3b.txt"');
 ### Exploit 2
 Microsoft has determined that a fix for this issue will be considered in a future version of this product or service.
 
-Web applications that do not properly encode the filename and users browse with MS Edge <= 44.18362.1.0 are vulnerable to downloading malicious files. Using '; in a filename bypasses the true extension and the downloaded content type.
+Web applications that do not properly encode the filename and users browsing with MS Edge <= 44.18362.1.0 are vulnerable to downloading malicious files. Using '; in a filename bypasses the true extension and the downloaded content type.
 
 Video of the issue in Microsoft Edge 44.18362.1.0
 
