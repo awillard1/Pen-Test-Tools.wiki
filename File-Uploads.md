@@ -13,7 +13,7 @@ UPDATE - Exploit 2 is a different bypass, vulnerable through 44.18362.1.0 (most 
 
 Normally with a filename is wrapped in "filename.ext", you expect the filename to be filename.ext
 
-### Exploit 1
+### Bypass exploit 1 - patched
 Microsoft Edge less than version 44.17763.1.0, you can insert a ; in your file name such as "filename.hta;.jpg"
 
 You would expect the filename to be filename.hta;.jpg (at least that is how is works in other browsers), but not in Microsoft Edge. Microsoft Edge truncates the filename. Even though our content disposition is:
@@ -52,7 +52,7 @@ If the developer would have encoded the filename, this wouldn't have been an iss
 header('Content-Disposition: attachment; filename="test.html%3b.txt"');
 ```
 
-### Exploit 2
+### Bypass exploit 2 - currently unpatched
 Microsoft has determined that a fix for this issue will be considered in a future version of this product or service.
 
 Who is impacted? Users browsing with Microsoft Edge <= 44.18362.1.0 visiting web applications that do not properly encode the filename. These users are vulnerable to downloading malicious files that have special characters in the filename which becomes truncated. Using '; in a filename bypasses the true extension of the file even when the filename is wrapped with quotes.
