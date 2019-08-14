@@ -71,7 +71,7 @@ This will be set on the response:
 Content-Disposition: attachment; filename="test.hta';.txt"
 ```
 
-Notice that the quotes wrap the filename and it still downloaded the hta file. The content type is text/plain; however, the file that is downloaded is a hta extension and can be run after downloading.
+Notice that the quotes wrap the filename and it downloaded the hta file. The content type is text/plain; however, the file that is downloaded is a hta extension and can be run after downloading.
 
 The Sample Code of the file demoing the Proof of Concept at https://www.aswsec.com/pub-release/filetype/hta.php:
 ```
