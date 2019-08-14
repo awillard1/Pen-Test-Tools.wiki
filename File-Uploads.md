@@ -57,7 +57,7 @@ header('Content-Disposition: attachment; filename="test.html%3b.txt"');
 ### Exploit 2
 Microsoft has determined that a fix for this issue will be considered in a future version of this product or service.
 
-Who is impacted? Users browsing with Microsoft Edge <= 44.18362.1.0 visiting web applications that do not properly encode the filename. These users are vulnerable to downloading malicious files that have special characters in the filename which becomes truncated. Using '; in a filename bypasses the true extension of the file.
+Who is impacted? Users browsing with Microsoft Edge <= 44.18362.1.0 visiting web applications that do not properly encode the filename. These users are vulnerable to downloading malicious files that have special characters in the filename which becomes truncated. Using '; in a filename bypasses the true extension of the file even when the filename is wrapped with quotes.
 
 Video of the issue in Microsoft Edge 44.18362.1.0
 
@@ -73,7 +73,7 @@ This will be set on the response:
 Content-Disposition: attachment; filename="test.hta';.txt"
 ```
 
-Even with the quotes wrapping the filename it still downloads a hta file. The content type is text/plain; however, the file that is downloaded is a HTA and can be run after downloading.
+Notice that the quotes wrap the filename and it still downloaded the hta file. The content type is text/plain; however, the file that is downloaded is a hta extension and can be run after downloading.
 
 The Sample Code of the file demoing the Proof of Concept at https://www.aswsec.com/pub-release/filetype/hta.php:
 ```
