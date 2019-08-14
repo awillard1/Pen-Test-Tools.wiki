@@ -15,7 +15,7 @@ javascript%0A:prompt(document.domain)
 javascript%0D:prompt(document.domain)
 javascript%09:prompt(document.domain)
 ```
-It is important to remember how HTML parse tabs, carriage returns and line feeds within attributes of an element.
+It is important to remember how HTML parses tabs, carriage returns and line feeds within attributes of an element. In this application the %0A,%0D and %09 were rendered, not as their encoding, allowing the HTML to be syntactically correct.
 
 ## Bypassing removal of your events
 A lot of applications attempt to strip known events. An application was looking for on<EVENT> but there was a bypass. Check for ways to bypass the checks.
