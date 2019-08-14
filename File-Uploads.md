@@ -70,7 +70,7 @@ Open MS Edge and visit:
 
 https://www.aswsec.com/pub-release/filetype/hta.php
 
-This will set on the response:
+This will be set on the response:
 ```
 Content-Disposition: attachment; filename="test.hta';.txt"
 ```
