@@ -148,7 +148,7 @@ Content-Disposition: attachment; filename="evil.pdf.hta"
 
 ## Wait when uploading to systems that use JavaScript checks
 
-So when the file is chosen, certain applications run checks against that file prior to uploading. Use this to your advantage. Choose a fake valid type, wait for the checks to run, then when you upload, intercept the request and then make modifications to your filename, content type and body of the file (as needed).
+When the file is chosen, certain applications run checks against that file prior to uploading. Use this to your advantage. Choose a fake valid type, wait for the checks to run, then when you upload, intercept the request and then make modifications to your filename, content type and body of the file (as needed).
 
 ## Content-Disposition Header
 
