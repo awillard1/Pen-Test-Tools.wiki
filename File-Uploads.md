@@ -1,6 +1,4 @@
-Recently I have been involved in testing different upload features in applications. Here are somethings I have learned.
-
-Firefox is your friend. Before I go into detail on this, I think that Firefox implemented the response headers correctly. I disagree with a browser that makes assumptions about the characters in a filename. If a developer can not encode a filename correctly for the Content-Disposition header, that is on the developer.
+When testing file upload functionality, not only is it important to modify the post parameters, but you should understand how your file is returned to you via the application. Understanding the Response headers and how browsers handles the filename in the Content-Disposition header if the file is returned as an attachment. 
 
 _**Check out the links and try them in different browsers.**_
 
