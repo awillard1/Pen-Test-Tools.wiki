@@ -27,5 +27,6 @@ In the file "scripts/sh/jtrpot.sh"
 `python3 /mnt/d/data/scripts/python/pot.py -f /home/awillard/src/john/run/john.pot -o /mnt/d/data/wordlists/pot.lst; cat /mnt/d/data/wordlists/pot.lst | sort | uniq > /mnt/d/data/wordlists/pot2.lst; rm /mnt/d/data/wordlists/pot.lst`
 
 In the file "scripts/sh/hc.sh" (I do the following because I have two different versions of hashcat on this machine that have been used to crack different files)
+
 `python3 /mnt/d/data/scripts/python/pot.py -f /mnt/d/data/hashcat/hashcat.potfile -o /mnt/d/data/wordlists/hcpot.lst; cat /mnt/d/data/wordlists/hcpot.lst | sort | uniq > /mnt/d/data/wordlists/hcpot2.lst; rm  /mnt/d/data/wordlists/hcpot.lst; python3 /mnt/d/data/scripts/python/pot.py -f /mnt/d/data/hashcat6/hashcat.potfile -o /mnt/d/data/wordlists/hc6pot.lst; cat /mnt/d/data/wordlists/hc6pot.lst | sort | uniq > /mnt/d/data/wordlists/hc6pot2.lst; rm  /mnt/d/data/wordlists/hc6pot.lst`
 
