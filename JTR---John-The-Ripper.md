@@ -6,7 +6,7 @@ While there are many things I love about hashcat, I use JTR a lot.
 
 When I crack with hashcat, I constantly run jtr from the cracked passwords with rules in jtr to crack more. The one thing that would drive me crazy is that I couldn't remember all the rules I created in john-local.conf or some of the obscure rule names in john.conf
 
-If you write your own rules or copy jtr rules, ensure they are in a john-local.conf file so they don't get destroyed when you update your version of jtr. I use the jumbo version of jtr.
+If you write your own rules, copy jtr rules off the internet or create your own rules from pack-master rulegen.py, ensure they are in a john-local.conf file so they don't get destroyed when you update your version of jtr. I use the jumbo version of jtr and a python3 version of rulegen.py.
 
 I wrote jtr-helper.py to implement things that I wish jtr did. The python script allows you to pick your rules by number to run.
 * The * does all the rules
