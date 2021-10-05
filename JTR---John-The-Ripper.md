@@ -1,5 +1,7 @@
 **_jtr-helper.py is just being developed and has a long way to go._**
 
+# jtr-helper.py 
+
 https://github.com/awillard1/Pen-Test-Tools/blob/master/python/jtr-helper.py
 
 Video of the -r usage
@@ -23,3 +25,9 @@ It also allows you to use more than 1 wordlist with the "-r" parameter passed.
 The implementation of -r of the script allows the recursive nature that is seen in hashcat. This means we can load john in a loop for multiple wordlists.
 
 I use windows subsystem linux with ubuntu and kali. This allows me to develop things on windows and then easily copy to linux. I can refer to the d drive on windows with /mnt/d. This has been useful because I can crack with the GPU on windows with hashcat6 and use the CPU with jtr. I use jtr usually with --fork:10 or --fork 16 on the system I use.
+
+# JTR Rules
+
+https://github.com/awillard1/Pen-Test-Tools/tree/master/jtr
+
+Here is an example of a version of john-local.conf and hashcat rules. Some hashcat rules had to be removed for them to work with jtr.
