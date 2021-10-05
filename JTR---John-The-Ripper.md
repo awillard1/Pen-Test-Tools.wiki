@@ -2,6 +2,11 @@
 
 https://github.com/awillard1/Pen-Test-Tools/blob/master/python/jtr-helper.py
 
+Video of the -r usage
+
+https://github.com/awillard1/Pen-Test-Tools/blob/master/python/documentation/helpexport.mp4?raw=true
+
+
 While there are many things I love about hashcat, I use JTR a lot.
 
 When I crack with hashcat, I constantly run jtr from the cracked passwords with rules in jtr to crack more. The one thing that would drive me crazy is that I couldn't remember all the rules I created in john-local.conf or some of the obscure rule names in john.conf
