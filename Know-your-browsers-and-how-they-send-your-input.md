@@ -48,7 +48,7 @@ Do not forget to attempt to break out of functions and don't just test in 1 brow
 This is not encompassing of how all the browsers work with characters. That should be a learning opportunity to discover other bypasses. It is important to also understand how browsers and web applications handle all sorts of characters and encodings.
 
 ## Try It
-Using various browsers see what happens. Then try Microsoft Edge.
+Using various browsers see what happens. Then try Microsoft Edge (older non chrome based browser; will not work in chrome based MS Edge).
 
 ```
 https://www.aswsec.com/pub-release/js/poc.php?s=a'){alert(123)};//
