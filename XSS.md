@@ -162,7 +162,7 @@ https://www.w3.org/TR/html52/single-page.html
 <IMG SRC=1 ONERROR=&#X61;&#X6C;&#X65;&#X72;&#X74;(1)>
 <IMG SRC=1 ONERROR =&#X61;&#X6C;&#X65;&#X72;&#X74;(1)>
 ```
-## Just for fun
+## Just for fun and potentially useful in CORS payloads
 
 ```html
 <a/href="data:text/html;charset=utf-8,<script>alert(123)</script>">Just Interesting</a>
