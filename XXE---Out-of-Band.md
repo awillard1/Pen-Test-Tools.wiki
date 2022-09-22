@@ -1,4 +1,4 @@
-The Out of Bounds payload I have been using for a long time is located at:
+The Out of Band payload I have been using for a long time is located at:
 
 https://raw.githubusercontent.com/awillard1/Pen-Test-Tools/master/xxe/oob.xml
 
