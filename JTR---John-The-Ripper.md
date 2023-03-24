@@ -1,7 +1,7 @@
 # Hail Mary example...
 
 ```
-./src/john/run/john hashes/*  --fork:16 --format=nt --prince wordlists/english.txt --prince-case-permute --prince-elem-cnt-min=1 --min-length:10 --rules-stack:dup,mega1
+./src/john/run/john hashes/*  --fork:16 --format=nt --prince wordlists/english.txt --prince-case-permute --prince-elem-cnt-min=1 --min-length:10 --rules:up --rules-stack:mega1,dup
 ```
 
 **_jtr-helper.py is just being developed and has a long way to go._**
