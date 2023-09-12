@@ -1,3 +1,6 @@
+## For more interesting payloads access my gist:
+https://gist.github.com/awillard1/b7fca971833311957a4ec149815835ca
+
 ## Message displayed when attempting CVE-2017-5638
 You can get a reflected XSS via the content-type request header if you inject:
 ```
