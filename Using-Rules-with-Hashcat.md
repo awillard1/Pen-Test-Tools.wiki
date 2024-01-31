@@ -26,7 +26,7 @@ Another useful rule to duplicate the words is:
 ```
 p1c
 p2c
-p2c
+p3c
 ```
 
 ```
