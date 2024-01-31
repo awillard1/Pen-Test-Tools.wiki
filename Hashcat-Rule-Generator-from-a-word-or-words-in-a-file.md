@@ -1,6 +1,6 @@
 During the course of password cracking, several rules had been created based on client acronyms, but I kept getting confused which permutations I needed in my rule files.
 
-After discussing the issues with Jake Miller (https://laconicwolf.com/), a version of the script started to take shape. The rule generator needed to create the pre and append rules based on the characters passed to the script.
+After discussing the issues with Jake Miller, a version of the script started to take shape. The rule generator needed to create the pre and append rules based on the characters passed to the script.
 
 These python scripts (https://github.com/awillard1/Pen-Test-Tools/blob/master/hashcat/rule_generator.py and https://github.com/awillard1/Pen-Test-Tools/blob/master/hashcat/rule_generator_simple.py) were based on the work done by madglory (https://github.com/madglory/permute_wordlist/blob/master/permuteWordlist.py)
 
